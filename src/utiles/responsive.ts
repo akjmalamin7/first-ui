@@ -1,3 +1,5 @@
+import { colorMap, type Color } from "./map.types";
+
 export type Breakpoint = "initial" | "sm" | "md" | "lg" | "xl" | "2xl";
 
 export type ResponsiveValue<T> = T | Partial<Record<Breakpoint, T>>;
@@ -31,4 +33,13 @@ export function responsiveClass<T extends PropertyKey>(
   }
 
   return classes.join(" ");
+}
+
+export function resolveColor(
+  color?: string,
+  fallback: Color = "primary",
+): Color {
+  if (!color) return fallback;
+
+  return (color in colorMap ? color : fallback) as Color;
 }

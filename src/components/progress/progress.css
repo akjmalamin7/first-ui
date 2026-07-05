@@ -1,0 +1,80 @@
+.fastui-progress-striped {
+  background-size: 1rem 1rem;
+
+  background-image: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.2) 25%,
+    transparent 25%,
+    transparent 50%,
+    rgba(255, 255, 255, 0.2) 50%,
+    rgba(255, 255, 255, 0.2) 75%,
+    transparent 75%,
+    transparent
+  );
+}
+
+.fastui-progress-striped.fastui-progress-animated {
+  animation: fastui-progress-stripes 1s linear infinite;
+}
+
+@keyframes fastui-progress-stripes {
+  from {
+    background-position: 1rem 0;
+  }
+
+  to {
+    background-position: 0 0;
+  }
+}
+
+.fastui-progress-indeterminate {
+  position: relative;
+
+  overflow: hidden;
+  width: 40%;
+  animation: slide 1.2s infinite;
+}
+
+.fastui-progress-indeterminate::before {
+  content: "";
+
+  position: absolute;
+
+  left: -40%;
+
+  top: 0;
+
+  height: 100%;
+
+  width: 40%;
+
+  /* background: currentColor;
+
+  animation: fastui-progress-loading 1.4s infinite; */
+}
+
+@keyframes fastui-progress-loading {
+  from {
+    left: -40%;
+  }
+
+  to {
+    left: 100%;
+  }
+}
+@keyframes progressMove {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 40px 0;
+  }
+}
+@keyframes slide {
+  0% {
+    left: -40%;
+  }
+  100% {
+    left: 100%;
+  }
+}

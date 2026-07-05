@@ -12,6 +12,19 @@ export const paddingMap = {
 } as const;
 
 export type Padding = keyof typeof paddingMap;
+// color
+export const colorMap = {
+  primary: "bg-blue-600 text-white",
+  secondary: "bg-gray-600 text-white",
+  success: "bg-green-600 text-white",
+  info: "bg-sky-600 text-white",
+  warning: "bg-yellow-500 text-black",
+  danger: "bg-red-600 text-white",
+  white: "bg-white text-black",
+  blue: "bg-blue-500 text-white",
+} as const;
+
+export type Color = keyof typeof colorMap;
 // radius
 export const radiusMap = {
   none: "rounded-none",
@@ -251,3 +264,48 @@ export const flex_order_map = {
 } as const;
 
 export type FlexOrder = keyof typeof flex_order_map;
+
+export const width_map = {
+  auto: "w-auto",
+  full: "w-full",
+  fit: "w-fit",
+
+  4: "w-4",
+  8: "w-8",
+  10: "w-10",
+  12: "w-12",
+  16: "w-16",
+  20: "w-20",
+  24: "w-24",
+  32: "w-32",
+  40: "w-40",
+  48: "w-48",
+  56: "w-56",
+  64: "w-64",
+  72: "w-72",
+  80: "w-80",
+  96: "w-96",
+} as const;
+export type Width = keyof typeof width_map;
+export const height_map = {
+  auto: "h-auto",
+  full: "h-full",
+  fit: "h-fit",
+
+  4: "h-4",
+  8: "h-8",
+  10: "h-10",
+  12: "h-12",
+  16: "h-16",
+  20: "h-20",
+  24: "h-24",
+  32: "h-32",
+  40: "h-40",
+  48: "h-48",
+  56: "h-56",
+  64: "h-64",
+  72: "h-72",
+  80: "h-80",
+  96: "h-96",
+} as const;
+export type Height = keyof typeof height_map;

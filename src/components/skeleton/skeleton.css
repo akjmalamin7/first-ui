@@ -1,0 +1,61 @@
+::root {
+  --fastui-skeleton-color: #e0e0e0;
+  --fastui-skeleton-highlight: #f0f0f0;
+}
+.fastui-skeleton-wave {
+  position: relative;
+  overflow: hidden;
+}
+
+.fastui-skeleton-wave::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  transform: translateX(-100%);
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+
+  animation: fastui-wave 1.5s infinite;
+}
+
+@keyframes fastui-wave {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.fastui-skeleton-shine {
+  position: relative;
+
+  overflow: hidden;
+}
+
+.fastui-skeleton-shine::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background-size: 200% 100%;
+
+  animation: fastui-shine 1.8s linear infinite;
+}
+
+@keyframes fastui-shine {
+  from {
+    background-position: 200% 0;
+  }
+
+  to {
+    background-position: -200% 0;
+  }
+}
